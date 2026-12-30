@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Stylised 3D animated film look. A stocky badger inventor with brass goggles, a leather apron and a red bow tie stands in a workshop facing the camera and nods. Static camera, full figure in view.
+
+overall_soundscape: Light wind.
+
+non_diegetic_music: N/A

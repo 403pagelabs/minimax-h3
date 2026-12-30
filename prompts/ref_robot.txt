@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> is the white humanoid robot from <Picture 1>, featuring a smooth, glossy white body with metallic silver joints, a rounded head with a large black glass visor, and articulated hands with long, slender fingers.
+
+summary:
+[reference generation] The target video features <Subject 1> in a lush greenhouse, watering plants before turning to face the camera.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - retains its white body, silver joints, rounded head, black visor, and articulated hands.
+
+detailed_description:
+The target video is rendered in a highly detailed cinematic style with natural lighting, vibrant colors, and realistic textures.
+
+[Shot 1] The shot opens on a bright, sunlit greenhouse filled with dense tropical foliage, hanging vines, and small potted ferns. In the center of the frame stands <Subject 1>, a sleek white humanoid robot with a glossy finish, metallic silver joints, and a rounded head topped with a prominent black glass visor. The robot is holding a transparent glass watering can filled with clear water in its right hand. As the camera slowly pushes forward in a smooth tracking motion, <Subject 1> leans down slightly, carefully tilting the can to pour a steady stream of water onto a vibrant green plant in a terracotta pot. The water droplets glisten as they hit the soil, causing the leaves to sway gently under the weight. The robot's articulated silver fingers grip the handle firmly, showing precise, mechanical movements. As the watering is finished, <Subject 1> lifts its head up and smoothly rotates its upper torso ninety degrees to face the camera directly. Its black visor reflects the warm sunlight streaming through the greenhouse windows, and its smooth, white chest plate catches the soft, diffused light, emphasizing its futuristic design. The camera continues its slow push-in, capturing the robot's calm, poised stance amidst the verdant greenery.
+
+overall_soundscape:
+The soundscape features the gentle rustling of leaves, the distinct splashing of water hitting the soil, and the low hum of the greenhouse's ventilation system.
+
+non_diegetic_music: N/A

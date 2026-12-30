@@ -1,0 +1,6 @@
+h3:
+  base_path: /home/pgx403/Documents/minimax-h3/weights
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  vae: vae
+  loras: loras

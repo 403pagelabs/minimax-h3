@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> is the young girl from <Picture 1>, featuring her signature large green earmuff hat, orange scarf, purple winter coat with dark buttons, blue pants, brown boots, and green mittens, maintaining her distinct anime art style.
+
+summary:
+[reference generation] The video features <Subject 1> sitting on a sunny beach, building a sandcastle with her hands, while a gentle ocean breeze blows through her hair and clothes.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - her specific clothing, accessories, and anime art style are maintained.
+
+detailed_description:
+The video follows a vibrant, hand-drawn 2D anime art style characterized by clean outlines, soft cell shading, and bright, saturated colors. The lighting is warm and direct, suggesting a bright afternoon sun.
+
+[Shot 1] The video opens on a wide shot of a serene tropical beach under a cloudless, pale blue sky. In the center foreground, <Subject 1> sits on a light tan striped towel spread over golden sand. She wears her signature large green earmuff hat, orange scarf, purple winter coat with dark buttons, blue pants, brown boots, and green mittens. She is focused intently on constructing a small, detailed sandcastle in front of her. Her tiny hands work steadily, patting down a mound of sand and shaping the base of a tower. As she works, a gentle, steady sea breeze flows from left to right, causing her long strands of hair to sway softly behind her head. The breeze also catches her scarf, making the orange fabric flutter slightly around her neck, and ripples the hem of her purple coat. To her right, the turquoise ocean waves gently roll toward the shore, breaking into delicate white foam that glides over the wet sand. The deep blue water sparkles under the sunlight, reflecting the bright sky. Behind her, a row of tall, slender palm trees leans gracefully toward the water, their long green fronds swaying in rhythmic unison with the wind. In the distant background, a small, wooden pier stretches out into the calm sea, adding depth to the peaceful coastal landscape. The camera maintains a static, composed wide shot, capturing the tranquil harmony between <Subject 1> and the natural beauty of the beach. As the video concludes, she pauses her building, looking up briefly at the horizon with a faint, content smile before returning her attention to her masterpiece.
+
+overall_soundscape:
+The soundscape is dominated by the constant, soothing wash of ocean waves rolling onto the shore, accompanied by the soft, rhythmic rustle of palm fronds swaying in the breeze. Throughout the scene, the distinct, muffled thuds and scrapes of <Subject 1>'s mittens pressing and shaping the moist sand provide a tactile foley layer, punctuated by her occasional, quiet exhales of concentration.
+
+non_diegetic_music: N/A

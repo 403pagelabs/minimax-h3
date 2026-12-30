@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Flat hand-drawn 2D cartoon animation with bold outlines. A small girl with a round face, green bobble hat, orange scarf and purple coat stands in a snowy village street, facing the camera, and waves. Static camera, full figure in view.
+
+overall_soundscape: Light wind.
+
+non_diegetic_music: N/A

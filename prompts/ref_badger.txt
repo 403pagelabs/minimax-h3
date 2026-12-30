@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is the badger character from <Picture 1>, featuring black and white fur, a green striped shirt, a red bowtie, brown overalls, yellow goggles, and a hammer tucked in his belt.
+
+summary:
+[reference generation] The video depicts <Subject 1> riding a bicycle through a bustling outdoor market under bright sunlight, eventually ringing the bike's bell.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - the badger character retains his specific fur pattern, green striped shirt, red bowtie, brown overalls, yellow goggles, and hammer accessory throughout the ride.
+
+detailed_description:
+The video features a vibrant, cinematic 3D animation style with realistic textures and warm, natural lighting.
+
+[Shot 1] The shot opens on a wide view of a bustling outdoor market street bathed in bright, afternoon sunlight. <Subject 1>, the badger character, pedaling a vintage black bicycle, enters the frame from the left side. He maintains his distinctive appearance, wearing his signature green striped shirt, a small red bowtie around his neck, and sturdy brown overalls. His large, yellow goggles rest securely over his eyes, and his trusty hammer is clearly visible, tucked into the leather loop of his apron. As he rides, the camera smoothly tracks laterally to the right, keeping him centered in the frame. The background reveals rows of wooden market stalls overflowing with colorful fruits like oranges and apples, along with bundles of dried herbs hanging from rustic beams. Pedestrians—other anthropomorphic forest creatures in simple attire—walk alongside the stalls, occasionally glancing toward the passing badger. Dust motes dance in the golden light filtering through the overhead banners. <Subject 1> pedals with steady determination, his thick tail swaying slightly behind the seat. The ambient market noise consists of a constant, lively hum of chatter, distant laughter, and the rhythmic clatter of wooden wheels on the dirt path.
+
+As the bicycle moves deeper into the heart of the market, the camera slows its tracking speed slightly, pushing forward to emphasize the badger's journey. <Subject 1> reaches out with his right hand towards the handlebars. In a deliberate motion, he presses down on the silver bell attached to the front. A crisp, metallic 'ring' echoes clearly over the ambient crowd noise. The sound of the bell causes a few nearby shoppers to pause and turn their heads toward the bicycle. <Subject 1> continues pedaling forward, his face set in a cheerful, focused expression beneath his goggles. The camera maintains its smooth, low-angle tracking shot, capturing the way the bicycle’s tires kick up tiny puffs of dust from the dry ground. The shot concludes with the badger riding gracefully past a large stack of woven baskets, leaving the busy marketplace in his wake.
+
+overall_soundscape:
+The overall soundscape is dominated by a lively, immersive outdoor market atmosphere. This includes a dense, continuous layer of overlapping voices, distant laughter, and the distinct, periodic clinking of merchandise. Layered underneath is the persistent, rhythmic squeak of the bicycle's chain and the soft crunching of rubber tires rolling over packed dirt and gravel. These ambient elements provide a rich, grounded acoustic environment that heightens the realism of the scene.
+
+non_diegetic_music: N/A

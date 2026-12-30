@@ -1,0 +1,19 @@
+# Model weights (79 GB) — fetched via fetch-*.sh, never commit
+weights/*
+!weights/README.md
+
+# Native Tela engine (15 GB, has its own git) and vendored ComfyUI (own git)
+tela/
+ComfyUI/
+
+# Python env and unpacked headers
+venv/
+pyheaders/
+__pycache__/
+*.pyc
+
+# Generated output and runtime state / personal content
+output/
+photos/
+logs/
+project_files.txt

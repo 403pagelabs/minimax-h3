@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, a medium-wide shot frames a red fox trotting through a snowy pine forest at sunrise. Golden light slants between the dark trunks and catches drifting ice crystals. The camera tracks alongside the fox at slow speed. The fox's breath steams, and its paws press crisp prints into the fresh powder. It stops, raises its head and pricks its ears toward the camera, then gives one short, high bark.
+
+overall_soundscape: Soft rhythmic crunching of paws on snow, a light wind through pine branches, a distant crow, and one short fox bark near the end.
+
+non_diegetic_music: None.

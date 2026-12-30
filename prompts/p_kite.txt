@@ -1,0 +1,13 @@
+subject_definitions:
+<Subject 1> is the main character or object from <Picture 1> and <Picture 2>, with exactly the same shape, colours, markings, clothing and art style. Only the character is taken from <Picture 1> and <Picture 2>, not the background or pose.
+
+summary: [reference generation] The badger flies a red kite on a hill The main character is <Subject 1>, in a new setting that differs from <Picture 1> and <Picture 2>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - shape, colours, markings, clothing and art style stay identical in every frame.
+
+detailed_description: The art style matches <Subject 1>. [Shot 1] From the first moment the shot shows the new setting described here, with the surroundings clearly visible: The badger flies a red kite on a hill The main character is <Subject 1>, already in this setting and taking part in the action.
+
+overall_soundscape: Natural ambient sound that matches the scene.
+
+non_diegetic_music: N/A
